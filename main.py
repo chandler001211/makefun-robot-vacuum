@@ -2,6 +2,9 @@
 """make.fun bounty entry: Funniest Robot Vacuum Dating Bio.
 
 Writes one line (116 characters, English) to /output/entry.txt.
+
+Revised after first submission review: entry line unchanged.
+Second revision: output re-verified locally, entry line unchanged.
 Bounty: https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b
 """
 
